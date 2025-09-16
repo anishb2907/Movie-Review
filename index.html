@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Review - Dil Bechara</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #eaeaea;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: #1c1c1c;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 14px;
+            color: #ff6f61;
+            margin: 10px 0;
+        }
+
+        header a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+            padding: 8px 12px;
+            border-radius: 4px;
+            background-color: #444;
+            font-weight: bold;
+        }
+
+        header a:hover {
+            background-color: #ff6f61;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .img {
+            float: right;
+            width: 350px;
+            height: auto;
+            border-radius: 10px;
+            margin-left: 20px;
+        }
+
+        h2 {
+            color: #b22222;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #ffcc00;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: vertical;
+            height: 120px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #1c1c1c;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #444;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Movie Review</h1>
+    <p>The Most Honest Movie Review Page</p>
+    <a href="#details">Details</a>
+    <a href="#cast">Cast</a>
+    <a href="#budget">Budget</a>
+    <a href="#rating">Rating</a>
+</header>
+
+<div class="container" id="details">
+    <h2>Movie Details</h2>
+    <img src="dill.jpg" alt="Dil Bechara" class="img">
+    <p><strong>Movie Name:</strong> Dil Bechara</p>
+    <p><strong>Year of Release:</strong> 2020</p>
+    <p><strong>Genre:</strong> Emotional, Funny, Tragic</p>
+    <p><strong>Date of Release:</strong> 24 July 2020</p>
+    <p><strong>Director:</strong> Mukesh Chhabra</p>
+    <p><strong>Writer:</strong> Shashank Khaitaan</p>
+    <p><strong>Producers:</strong> Homi Adajania and Dinesh Vijan</p>
+</div>
+
+<div class="container" id="cast">
+    <h2>Cast & Crew</h2>
+    <ul>
+        <li><strong>Sushant Singh Rajput as</strong> Immanuel Rajkumar Junior</li>
+        <li><strong>Sanjana Sanghi as</strong> Kizie Babu</li>
+        <li><strong>Saif Ali Khan as</strong> Abhimanyu Veer</li>
+        <li><strong>Sahil Vaid as</strong> JP</li>
+    </ul>
+</div>
+
+<div class="container" id="budget">
+    <h2>Budget & Collection</h2>
+    <h3><strong>Budget:</strong> ₹30 Crore</h3>
+    <h3><strong>Collection:</strong> ₹100 Crore</h3>
+</div>
+
+<div class="container" id="rating">
+    <h2>Category-wise Rating</h2>
+    <label for="direction">Direction:</label>
+    <select id="direction" name="direction">
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+    </select>
+
+    <label for="acting">Acting:</label>
+    <select id="acting" name="acting">
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+    </select>
+
+    <label for="editing">Editing:</label>
+    <select id="editing" name="editing">
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+    </select>
+
+    <label for="story">Story & Screenplay:</label>
+    <select id="story" name="story">
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+    </select>
+
+    <label for="visuals">Visuals & Graphics:</label>
+    <select id="visuals" name="visuals">
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+    </select>
+
+    <label for="overall">Overall Rating:</label>
+    <select id="overall" name="overall">
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+    </select>
+
+    <label for="review">Your Review:</label>
+    <textarea id="review" name="review" placeholder="Write your thoughts..."></textarea>
+
+    <button type="submit">Submit Review</button>
+</div>
+
+</body>
+</html>
